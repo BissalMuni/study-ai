@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ai-video-guide)",
+      "Bash(mkdir -p ai-video-guide/css ai-video-guide/js ai-video-guide/guides)",
+      "Bash(npm create vite@latest ai-video-guide -- --template react)",
+      "Bash(npm install)",
+      "Bash(npm run build)",
+      "Bash(npm run dev)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
